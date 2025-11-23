@@ -56,6 +56,8 @@ tokens.txt
 data/
 *.csv
 *.json
+# But allow example JSON files
+!causal_shilling_detection/examples/*.json
 *.parquet
 *.h5
 *.hdf5

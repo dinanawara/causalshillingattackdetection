@@ -1,0 +1,26 @@
+{
+  "user_id": "user_12345",
+  "ratings": [5.0, 5.0, 5.0, 4.5, 5.0],
+  "review_lengths": [120, 95, 110, 88, 105],
+  "timestamps": [
+    "2024-01-15T10:30:00",
+    "2024-01-15T10:35:00",
+    "2024-01-15T10:40:00",
+    "2024-01-15T10:45:00",
+    "2024-01-15T10:50:00"
+  ],
+  "product_categories": ["electronics", "electronics", "electronics", "electronics", "electronics"],
+  "review_texts": [
+    "Amazing product! Best purchase ever! Highly recommend!",
+    "Excellent quality, fast shipping, great value!",
+    "Perfect! Exactly as described. Very satisfied!",
+    "Good product, works well. Happy with purchase.",
+    "Outstanding! Exceeded expectations. Will buy again!"
+  ],
+  "metadata": {
+    "account_age_days": 30,
+    "total_reviews": 5,
+    "verified_purchase": false
+  }
+}
+
