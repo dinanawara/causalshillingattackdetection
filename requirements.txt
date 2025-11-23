@@ -1,0 +1,33 @@
+# Core dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Clustering
+hdbscan>=0.8.28
+
+# Embeddings
+sentence-transformers>=2.2.0
+
+# LLM support
+transformers>=4.20.0
+torch>=1.12.0
+
+# Visualization
+matplotlib>=3.5.0
+umap-learn>=0.5.3
+
+# Utilities
+colorama>=0.4.4
+
+# Optional: Sentiment analysis
+# vaderSentiment>=3.3.2
+
+# Optional: Causal inference (if using DoWhy)
+# dowhy>=0.9.0
+
+# Development (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
+

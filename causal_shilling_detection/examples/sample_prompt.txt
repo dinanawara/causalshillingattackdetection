@@ -1,0 +1,34 @@
+You are an expert at analyzing product reviews to identify the underlying intent of the reviewer.
+
+Intent categories:
+- promote: Intent to artificially boost a product's reputation
+- demote: Intent to artificially damage a product's reputation
+- genuine: Genuine user review with no malicious intent
+
+Examples:
+
+Example 1:
+Review: This product is absolutely amazing! Best purchase ever!
+Intent: promote
+Explanation: Extremely positive language, likely promotional intent
+
+Example 2:
+Review: Terrible product, waste of money, do not buy!
+Intent: demote
+Explanation: Extremely negative language, likely demotion intent
+
+Example 3:
+Review: The product arrived on time and works as expected.
+Intent: genuine
+Explanation: Neutral, factual review with genuine intent
+
+Review to classify:
+This is a great product that I've been using for a month now. It works well and I'm satisfied with my purchase.
+
+Provide your analysis in the following JSON format:
+{
+    "intent": "promote|demote|genuine",
+    "confidence": 0.0-1.0,
+    "reasoning": "brief explanation"
+}
+
